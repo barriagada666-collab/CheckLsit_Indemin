@@ -1,3 +1,7 @@
+# CheckLsit_Indemin
+
+[![Versión](https://img.shields.io/badge/Versión-0.0.1-8b5cf6?style=for-the-badge&logoColor=white&labelColor=4c1d95)](https://github.com/barriagada666-collab) [![Node](https://img.shields.io/badge/Node-339933?style=for-the-badge&logoColor=white&logo=node.js)](https://github.com/barriagada666-collab) [![Ionic](https://img.shields.io/badge/Ionic-3880ff?style=for-the-badge&logoColor=white&logo=ionic)](https://github.com/barriagada666-collab) [![Capacitor](https://img.shields.io/badge/Capacitor-53b9ff?style=for-the-badge&logoColor=white&logo=capacitor)](https://github.com/barriagada666-collab)
+
 check list indemin
 "La aplicación de tareas pendientes: Mantente organizado y aumenta la productividad. Agrega, actualiza y elimina tareas con facilidad. Establece prioridades, fechas de vencimiento y sigue el progreso. Interfaz amigable para uso personal y en equipo. Simplifica tu flujo de trabajo y mantente al tanto de tus pendientes."
 
