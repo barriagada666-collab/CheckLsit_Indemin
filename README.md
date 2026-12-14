@@ -1,5 +1,9 @@
 # CheckLsit_Indemin
 
+<p align="center">
+  <img src="src/assets/icon/favicon.png" alt="Logo de la aplicación" width="110" />
+</p>
+
 [![Versión](https://img.shields.io/badge/Versi%C3%B3n-0.0.1-8b5cf6?style=for-the-badge&logoColor=white&labelColor=4c1d95)](https://github.com/barriagada666-collab) [![Node](https://img.shields.io/badge/Node-339933?style=for-the-badge&labelColor=14532d&logo=node.js&logoColor=white)](https://github.com/barriagada666-collab) [![Ionic](https://img.shields.io/badge/Ionic-84cc16?style=for-the-badge&labelColor=3f6212&logo=ionic&logoColor=white)](https://github.com/barriagada666-collab) [![Capacitor](https://img.shields.io/badge/Capacitor-ec4899?style=for-the-badge&labelColor=831843&logo=capacitor&logoColor=white)](https://github.com/barriagada666-collab)
 
 check list indemin
